@@ -1,6 +1,32 @@
 # 📋 Gerenciador de Tarefas API
 
-API REST desenvolvida em **Go** utilizando o framework **Gin**, criada para gerenciamento simples de tarefas por meio de operações CRUD (Create, Read, Update e Delete).
+<p align="center">
+
+![Go](https://img.shields.io/badge/Go-1.24-00ADD8?style=for-the-badge&logo=go)
+![Gin](https://img.shields.io/badge/Gin-Framework-00B386?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST-API-orange?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Data-black?style=for-the-badge)
+
+</p>
+
+<p align="center">
+    <img src="images/banner.png" alt="Banner do Projeto">
+</p>
+
+<p align="center">
+    API REST desenvolvida em <strong>Go</strong> utilizando o framework <strong>Gin</strong>, criada para gerenciamento simples de tarefas por meio de operações CRUD (Create, Read, Update e Delete).
+</p>
+
+---
+
+## 🎥 Demonstração
+
+<p align="center">
+    <img src="images/Vídeo.gif" alt="Demonstração da API" width="900">
+</p>
+
+---
+
 
 ## 🚀 Tecnologias utilizadas
 
