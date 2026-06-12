@@ -87,8 +87,7 @@ http://localhost:8080
 ## 👥 Integrantes
 
 - Saulo
-- (Adicionar os demais integrantes)
+- Miriã
+- MakGregor
 
-## 📄 Licença
-
-Projeto desenvolvido para fins acadêmicos.
+## Projeto desenvolvido para fins acadêmicos.
