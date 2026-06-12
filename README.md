@@ -2,10 +2,10 @@
 
 <p align="center">
 
-![Go](https://img.shields.io/badge/Go-1.24-00ADD8?style=for-the-badge&logo=go)
-![Gin](https://img.shields.io/badge/Gin-Framework-00B386?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST-API-orange?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-Data-black?style=for-the-badge)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-009688?style=for-the-badge)
+![REST_API](https://img.shields.io/badge/REST_API-FF6F00?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json)
 
 </p>
 
@@ -112,8 +112,14 @@ http://localhost:8080
 
 ## 👥 Integrantes
 
-- Saulo
-- Miriã
-- MakGregor
+## 👥 Integrantes
+
+## 👥 Integrantes
+
+| Nome | GitHub |
+|------|---------|
+| Makgregor | [@Makgregor-Alte](https://github.com/Makgregor-Alte) |
+| Miriã | [@nebulosaorion](https://github.com/nebulosaorion) |
+| Saulo | [@sanotfound](https://github.com/sanotfound) |
 
 ## Projeto desenvolvido para fins acadêmicos.
