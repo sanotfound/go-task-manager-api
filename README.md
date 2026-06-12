@@ -112,9 +112,6 @@ http://localhost:8080
 
 ## 👥 Integrantes
 
-## 👥 Integrantes
-
-## 👥 Integrantes
 
 | Nome | GitHub |
 |------|---------|
