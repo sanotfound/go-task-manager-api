@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "titulo": "Tarefa de Linguagem de Programacao",
+        "descricao": "Construir um app de alto desempenho",
+        "status": "Pendente",
+        "prioridade": "Baixa",
+        "professor_id": 1,
+        "sincronizada_google": false
+    },
+    {
+        "id": 2,
+        "titulo": "Trabalho de TCC",
+        "descricao": "Disciplina de circuitos onde devo estudar e aprender e nao faltar as aulas",
+        "status": "Pendente",
+        "prioridade": "Alta",
+        "data_limite": "2026-06-19",
+        "professor_id": 1,
+        "google_event_id": "9teflrfclq6b57r9ne54msgsho",
+        "sincronizada_google": true
+    },
+    {
+        "id": 3,
+        "titulo": "Trabalho avaliado de Sistemas digitais",
+        "descricao": "Estudar pra caramba, estudar ate morrer de estudar",
+        "status": "Concluida",
+        "prioridade": "Baixa",
+        "data_limite": "2026-06-23",
+        "professor_id": 1,
+        "google_event_id": "hi779i4cse6gcecb6m4vclcu10",
+        "sincronizada_google": true
+    }
+]

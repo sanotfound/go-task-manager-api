@@ -1,0 +1,28 @@
+# Binarios
+/trabalho_api
+*.exe
+
+# Arquivos locais e segredos
+.env
+credentials.json
+google_token.json
+usuarios.json
+data/credentials.json
+data/google_token.json
+data/usuarios.json
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+web_frontend/.dart_tool/
+web_frontend/build/
+web_frontend/.flutter-plugins
+web_frontend/.flutter-plugins-dependencies
+web_frontend/.packages
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
